@@ -7,32 +7,162 @@
   <body style="margin: 0px; overflow: hidden;">
     <a-scene embedded arjs>
       
-      <!-- Your custom marker -->
-      <a-marker type="pattern" url="assets/pattern-marker.patt">
+      <!-- ICON 1: LATE DRIVE -->
+      <a-marker type="pattern" url="assets/pattern-icon1.patt">
         
-        <!-- Parent Entity: Handles the spinning spin (Y-axis) and the hopping motion -->
+        <!-- Parent Entity: Handles the floating motion -->
         <a-entity position="0 0.5 0"
-                  animation__hop="property: position; from: 0 0.5 0; to: 0 1.2 0; dir: alternate; loop: true; dur: 1200; easing: easeInOutSine"
-                  animation__spin="property: rotation; to: 0 360 0; loop: true; dur: 3000; easing: linear">
+                  animation__float="
+                  property: position; 
+                  from: 0 0.5 0; 
+                  to: 0 0.75 0; 
+                  dir: alternate; 
+                  loop: true; 
+                  dur: 2000"> 
           
           <!-- Child Entity: Tilts the text flat so it rotates horizontally like a rotor blade -->
           <a-entity rotation="-90 0 0">
             
             <!-- Main Text -->
-            <a-text value="DANIEL LEE IS AWESOME" 
+            <a-text value="A night drive I was not prepared for." 
                     align="center" 
                     color="#00FF88" 
+                    width="2.1" 
+                    wrap-count="28"
+                    position="0 0 0.01"
                     scale="2 2 2"
-                    side="double">
+                    side="double"
+                    animation_fade="
+                    property: material.opacity;
+                    from: 0.5;
+                    to: 1;
+                    dir: alternate;
+                    loop: true;
+                    dur: 2400">
+            
             </a-text>
 
-            <!-- Shadow Text Layer for 3D depth -->
-            <a-text value="DANIEL LEE" 
+          </a-entity>
+          
+        </a-entity>
+
+      </a-marker>
+
+      <!-- ICON 2: TENEBROUS TRAFFIC -->
+      <a-marker type="pattern" url="assets/pattern-icon3.patt">
+        
+        <!-- Parent Entity: Handles the floating motion -->
+        <a-entity position="0 0.5 0"
+                  animation__move="
+                  property: position; 
+                  from: -0.15 0.5 0; 
+                  to: 0.15 0.5 0; 
+                  dir: alternate; 
+                  loop: true; 
+                  dur: 2500"> 
+          
+          <!-- Child Entity: Tilts the text flat so it rotates horizontally like a rotor blade -->
+          <a-entity rotation="-90 0 0">
+            
+            <!-- Main Text -->
+            <a-text value="No highways, no lights, no wayfinding." 
                     align="center" 
-                    color="#003311" 
-                    position="0 0 -0.05"
+                    color="#FF6B4A" 
+                    width="2.1" 
+                    wrap-count="28"
+                    position="0 0 0.01"
                     scale="2 2 2"
-                    side="double">
+                    side="double"
+                    animation_fade="
+                    property: material.opacity;
+                    from: 0.5;
+                    to: 1;
+                    dir: alternate;
+                    loop: true;
+                    dur: 2000">
+            
+            </a-text>
+
+          </a-entity>
+          
+        </a-entity>
+
+      </a-marker>
+
+      <!-- ICON 3: FRIGID VIGIL -->
+      <a-marker type="pattern" url="assets/pattern-icon2.patt">
+        
+        <!-- Parent Entity: Handles the floating motion -->
+        <a-entity position="0 0.5 0"
+                  animation__float="
+                  property: position; 
+                  from: 0 0.45 0; 
+                  to: 0 0.6 0; 
+                  dir: alternate; 
+                  loop: true; 
+                  dur: 3000"> 
+          
+          <!-- Child Entity: Tilts the text flat so it rotates horizontally like a rotor blade -->
+          <a-entity rotation="-90 0 0">
+            
+            <!-- Main Text -->
+            <a-text value="Chilly patience in the patient lounge." 
+                    align="center" 
+                    color="#A5E8FF" 
+                    width="2.1" 
+                    wrap-count="28"
+                    position="0 0 0.01"
+                    scale="2 2 2"
+                    side="double"
+                    animation_fade="
+                    property: material.opacity;
+                    from: 0.6;
+                    to: 1;
+                    dir: alternate;
+                    loop: true;
+                    dur: 3400">
+            
+            </a-text>
+
+          </a-entity>
+          
+        </a-entity>
+
+      </a-marker>
+
+      <!-- ICON 4: THE DRIVE HOME -->
+      <a-marker type="pattern" url="assets/pattern-icon4.patt">
+        
+        <!-- Parent Entity: Handles the floating motion -->
+        <a-entity position="0 0.5 0"
+                  animation__pulse="
+                  property: position; 
+                  from: 0.95 0.95 0.95; 
+                  to: 1.05 1.05 1.05; 
+                  dir: alternate; 
+                  loop: true; 
+                  dur: 3000"> 
+          
+          <!-- Child Entity: Tilts the text flat so it rotates horizontally like a rotor blade -->
+          <a-entity rotation="-90 0 0">
+            
+            <!-- Main Text -->
+            <a-text value="A long but lighter drive home." 
+                    align="center" 
+                    color="#FFD166" 
+                    width="2.1" 
+                    wrap-count="28"
+                    position="0 0 0.01"
+                    scale="2 2 2"
+                    side="double"
+                    animation_fade="
+                    property: material.opacity;
+                    from: 0.7;
+                    to: 1;
+                    dir: alternate;
+                    loop: true;
+                    dur: 2900">
+            
             </a-text>
 
           </a-entity>
